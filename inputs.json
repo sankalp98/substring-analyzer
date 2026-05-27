@@ -1,0 +1,69 @@
+{
+  "alphabet": ["a", "b", "c"],
+  "strings": [
+    {
+      "id": 5,
+      "text": "aaaa"
+    },
+    {
+      "id": 2,
+      "text": "ababa"
+    },
+    {
+      "id": 8,
+      "text": "abca"
+    },
+    {
+      "id": 1,
+      "text": ""
+    },
+    {
+      "id": 6,
+      "text": "aabb"
+    },
+    {
+      "id": 3,
+      "text": "abcabc"
+    },
+    {
+      "id": 10,
+      "text": "aaabbbccc"
+    },
+    {
+      "id": 4,
+      "text": "cbacba"
+    },
+    {
+      "id": 7,
+      "text": "abcabca"
+    },
+    {
+      "id": 9,
+      "text": "bbbb"
+    },
+    {
+      "id": 11,
+      "text": "abcd"
+    },
+    {
+      "id": 12
+    },
+    {
+      "id": 13,
+      "text": 123
+    },
+    {
+      "id": 2,
+      "text": "cba"
+    },
+    {
+      "id": "14",
+      "text": "abc"
+    },
+    "noise entry",
+    999,
+    {
+      "not_a_record": true
+    }
+  ]
+}
